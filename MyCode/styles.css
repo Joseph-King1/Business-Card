@@ -1,0 +1,50 @@
+body {
+    margin: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+img {
+    max-width: 250px;
+    max-height: 160px;
+}
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: right;
+    background: #344E41;
+    color: #FF8C00;
+    border-bottom: 6px solid #BFD8BD;
+    border-left: 3px solid #BFD8BD;
+    border-top-right-radius: 5px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);;
+    transition: transform 0.5 sec ease-in-out;
+   }
+
+.card:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 5px 10px rgba(0,0,0,0.4);
+    color: #dbbd14;
+}
+.crown {
+    display: inline-block;
+    transition: transform 0.3 sec ease;
+}
+.name:hover .crown {
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(-15deg); }
+  50% { transform: rotate(15deg); }
+  75% { transform: rotate(-10deg); }
+  100% { transform: rotate(0deg); }
+}
+
+
